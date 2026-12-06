@@ -1,0 +1,16 @@
+kolom,nilai_kategori,porsi
+protocol,Tcp,0.2497
+protocol,Http,0.2001
+protocol,Https,0.1999
+protocol,Udp,0.1502
+protocol,Icmp,0.0998
+protocol,Ssh,0.0504
+protocol,Ftp,0.0499
+action,Allowed,0.5
+action,Blocked,0.5
+threat_label,Benign,0.9193
+threat_label,Suspicious,0.0603
+threat_label,Malicious,0.0204
+log_type,Firewall,0.3337
+log_type,Application,0.3335
+log_type,Ids,0.3328

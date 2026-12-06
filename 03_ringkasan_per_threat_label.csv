@@ -1,0 +1,4 @@
+threat_label,total_bytes,banyak_log,rata2_bytes
+Benign,24126878391,963964,25028.82
+Suspicious,1581925012,63178,25039.18
+Malicious,536043413,21433,25010.19

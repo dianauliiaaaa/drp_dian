@@ -1,0 +1,9 @@
+peran,kolom
+Waktu,timestamp
+Angka,bytes_transferred
+Kategori,protocol
+Kategori,action
+Kategori,threat_label
+Kategori,log_type
+Identitas,source_ip
+Identitas,dest_ip

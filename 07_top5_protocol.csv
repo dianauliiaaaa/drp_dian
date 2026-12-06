@@ -1,0 +1,6 @@
+protocol,bytes_transferred
+Tcp,6544418291
+Http,5258213708
+Https,5244373482
+Udp,3936839813
+Icmp,2622231721

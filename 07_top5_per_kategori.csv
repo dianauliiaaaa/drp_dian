@@ -1,0 +1,14 @@
+kolom,nilai_kategori,total_bytes
+protocol,Tcp,6544418291
+protocol,Http,5258213708
+protocol,Https,5244373482
+protocol,Udp,3936839813
+protocol,Icmp,2622231721
+action,Blocked,13128125785
+action,Allowed,13116721031
+threat_label,Benign,24126878391
+threat_label,Suspicious,1581925012
+threat_label,Malicious,536043413
+log_type,Firewall,8760538283
+log_type,Application,8756700669
+log_type,Ids,8727607864
